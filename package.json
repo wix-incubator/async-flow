@@ -22,7 +22,7 @@
     "url": "git+https://github.com/wix-incubator/async-flow.git"
   },
   "devDependencies": {
-    "@babel/core": "7.4.3",
+    "@babel/core": "7.29.6",
     "@babel/runtime": "7.4.3",
     "@types/jest": "23.3.13",
     "babel-jest": "24.7.1",
